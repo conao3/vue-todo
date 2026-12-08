@@ -30,5 +30,8 @@
     "presets": [
       "@babel/preset-env"
     ]
+  },
+  "resolutions": {
+    "terser": ">=5.51.3"
   }
 }
